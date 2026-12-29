@@ -3,16 +3,16 @@
 <img src="assets/banner.svg" alt="Yandex Maps Patches" width="100%">
 
 <p>
-  <img src="https://img.shields.io/github/v/release/PerfLite/morphe-patches-YandexMaps?style=flat-square" alt="release">
-  <img src="https://img.shields.io/github/license/PerfLite/morphe-patches-YandexMaps?style=flat-square" alt="license">
-  <img src="https://img.shields.io/github/languages/top/PerfLite/morphe-patches-YandexMaps?style=flat-square" alt="language">
-  <img src="https://img.shields.io/github/stars/PerfLite/morphe-patches-YandexMaps?style=flat-square" alt="stars">
-  <img src="https://img.shields.io/github/downloads/PerfLite/morphe-patches-YandexMaps/total?style=flat-square" alt="downloads">
+  <img src="https://img.shields.io/github/v/release/hexberk/morphe-patches-YandexMaps?style=flat-square" alt="release">
+  <img src="https://img.shields.io/github/license/hexberk/morphe-patches-YandexMaps?style=flat-square" alt="license">
+  <img src="https://img.shields.io/github/languages/top/hexberk/morphe-patches-YandexMaps?style=flat-square" alt="language">
+  <img src="https://img.shields.io/github/stars/hexberk/morphe-patches-YandexMaps?style=flat-square" alt="stars">
+  <img src="https://img.shields.io/github/downloads/hexberk/morphe-patches-YandexMaps/total?style=flat-square" alt="downloads">
 </p>
 
 <p>
-  <a href="https://github.com/PerfLite/morphe-patches-YandexMaps/releases/latest"><b>⬇️ Скачать</b></a> ·
-  <a href="https://github.com/PerfLite/morphe-patches-YandexMaps/releases">📦 Все релизы</a>
+  <a href="https://github.com/hexberk/morphe-patches-YandexMaps/releases/latest"><b>⬇️ Скачать</b></a> ·
+  <a href="https://github.com/hexberk/morphe-patches-YandexMaps/releases">📦 Все релизы</a>
 </p>
 
 </div>
@@ -21,11 +21,13 @@
 
 | Файл | Описание | Ссылка |
 |---|---|---|
-| `patches-1.0.0.mpp` | Бандл патчей Morphe для Яндекс Карт и Навигатора | [Скачать](https://github.com/PerfLite/morphe-patches-YandexMaps/releases/latest/download/patches-1.0.0.mpp) |
+| `patches-1.1.0.mpp` | Бандл патчей Morphe для Яндекс Карт и Навигатора | [Скачать](https://github.com/hexberk/morphe-patches-YandexMaps/releases/latest/download/patches-1.1.0.mpp) |
 
-> Старые версии и список изменений: [Релизы](https://github.com/PerfLite/morphe-patches-YandexMaps/releases)
+> Старые версии и список изменений: [Релизы](https://github.com/hexberk/morphe-patches-YandexMaps/releases)
 
 ---
+
+Форк [PerfLite/morphe-patches-YandexMaps](https://github.com/PerfLite/morphe-patches-YandexMaps): добавлены отключение GPS в фоне, Навигатор и полная подмена проверок VPN.
 
 Источник патчей [Morphe](https://morphe.software/) для приложений **Яндекс Карты** (`ru.yandex.yandexmaps`) и **Яндекс Навигатор** (`ru.yandex.yandexnavi`).
 
@@ -47,7 +49,7 @@
 Добавьте ссылку на репозиторий в **Morphe** (`v2.12.0-dev.4` или новее) в качестве источника патчей (Настройки → Источники → Добавить):
 
 ```
-https://github.com/PerfLite/morphe-patches-YandexMaps
+https://github.com/hexberk/morphe-patches-YandexMaps
 ```
 
 > Целевые приложения: Яндекс Карты `32.1.3` (`739757580`) и Яндекс Навигатор `32.1.3` (`739757570`), `minSdk 26`.
